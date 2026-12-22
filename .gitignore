@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Challenge source data and generated datasets
+/data/raw/
+/data/processed/
+*.zip
+
+# Local secrets
+.env
+.env.*
+!.env.example
